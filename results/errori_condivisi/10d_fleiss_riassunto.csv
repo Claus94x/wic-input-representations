@@ -1,0 +1,7 @@
+,orizzontale,verticale,differenza,ic95_basso,ic95_alto
+"Fleiss, errori",0.541652,0.360469,0.181183,0.175081,0.187812
+"Cohen medio, errori",0.542745,0.370688,0.172057,,
+"Fleiss, risposte",0.618458,0.47402,0.144438,,
+"Cohen medio, risposte",0.619782,0.477687,0.142095,,
+"Fleiss, errori, senza fold con run segnalati",0.571947,0.383652,0.188295,,
+"Fleiss, errori, senza NomicBERT",0.584132,0.439966,0.144166,,

@@ -1,0 +1,5 @@
+,stima,ic95_basso,ic95_alto
+Jaccard: orizzontale − verticale,0.1332,0.1292,0.1377
+κ: orizzontale − verticale,0.1721,0.1661,0.1783
+Jaccard: verticale − misto,0.0072,0.0061,0.0081
+κ: verticale − misto,0.0097,0.0081,0.0112

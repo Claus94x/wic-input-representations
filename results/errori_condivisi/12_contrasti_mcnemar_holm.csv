@@ -1,0 +1,99 @@
+modello,contrasto,A,B,versione,fold_esclusi,solo_A,solo_B,delta_pp,p,p_holm,significativo
+NomicBERT,marcatori con prefisso,full,no_highlight,tutti i fold,-,960,613,5.72041,0.0,0.0,True
+NomicBERT,marcatori con prefisso,full,no_highlight,senza segnalati,-,960,613,5.72041,0.0,0.0,True
+NomicBERT,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,1067,875,3.16518,1e-05,4e-05,True
+NomicBERT,marcatori senza prefisso,no_prefix,plain,senza segnalati,"3,4",521,454,1.84066,0.03449,0.06898,False
+NomicBERT,prefisso con marcatori,full,no_prefix,tutti i fold,-,992,692,4.9456,0.0,0.0,True
+NomicBERT,prefisso con marcatori,full,no_prefix,senza segnalati,4,712,526,3.83268,0.0,0.0,True
+NomicBERT,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,1141,996,2.39037,0.00183,0.00223,True
+NomicBERT,prefisso senza marcatori,no_highlight,plain,senza segnalati,3,829,809,0.41212,0.63876,0.63876,False
+NomicBERT,lemma,word_only,plain,tutti i fold,-,1224,1067,2.5882,0.00111,0.00223,True
+NomicBERT,lemma,word_only,plain,senza segnalati,3,772,590,3.75026,0.0,0.0,True
+NomicBERT,tag costante,pos_only,plain,tutti i fold,-,1041,1386,-5.68744,0.0,0.0,True
+NomicBERT,tag costante,pos_only,plain,senza segnalati,"1,2,3",362,483,-4.98558,4e-05,0.00011,True
+NomicBERT,lemma contro tag,word_only,pos_only,tutti i fold,-,1633,1131,8.27563,0.0,0.0,True
+NomicBERT,lemma contro tag,word_only,pos_only,senza segnalati,"1,2,3",530,375,6.38649,0.0,0.0,True
+UltraBERT,marcatori con prefisso,full,no_highlight,tutti i fold,-,463,749,-4.7148,0.0,0.0,True
+UltraBERT,marcatori con prefisso,full,no_highlight,senza segnalati,0,344,413,-1.42209,0.0134,0.05361,False
+UltraBERT,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,489,713,-3.69271,0.0,0.0,True
+UltraBERT,marcatori senza prefisso,no_prefix,plain,senza segnalati,0,373,387,-0.28854,0.63727,0.63727,False
+UltraBERT,prefisso con marcatori,full,no_prefix,tutti i fold,-,515,464,0.84075,0.10999,0.21999,False
+UltraBERT,prefisso con marcatori,full,no_prefix,senza segnalati,0,342,303,0.80379,0.13453,0.40358,False
+UltraBERT,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,472,359,1.86284,0.0001,0.0004,True
+UltraBERT,prefisso senza marcatori,no_highlight,plain,senza segnalati,-,472,359,1.86284,0.0001,0.0006,True
+UltraBERT,lemma,word_only,plain,tutti i fold,-,453,367,1.41774,0.00297,0.00891,True
+UltraBERT,lemma,word_only,plain,senza segnalati,-,453,367,1.41774,0.00297,0.01486,True
+UltraBERT,tag costante,pos_only,plain,tutti i fold,-,454,331,2.0277,1e-05,6e-05,True
+UltraBERT,tag costante,pos_only,plain,senza segnalati,-,454,331,2.0277,1e-05,9e-05,True
+UltraBERT,lemma contro tag,word_only,pos_only,tutti i fold,-,342,379,-0.60996,0.17997,0.21999,False
+UltraBERT,lemma contro tag,word_only,pos_only,senza segnalati,-,342,379,-0.60996,0.17997,0.40358,False
+Ettin,marcatori con prefisso,full,no_highlight,tutti i fold,-,397,527,-2.14309,2e-05,0.00013,True
+Ettin,marcatori con prefisso,full,no_highlight,senza segnalati,-,397,527,-2.14309,2e-05,0.00013,True
+Ettin,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,465,620,-2.55523,0.0,2e-05,True
+Ettin,marcatori senza prefisso,no_prefix,plain,senza segnalati,-,465,620,-2.55523,0.0,2e-05,True
+Ettin,prefisso con marcatori,full,no_prefix,tutti i fold,-,520,502,0.29674,0.59491,1.0,False
+Ettin,prefisso con marcatori,full,no_prefix,senza segnalati,-,520,502,0.29674,0.59491,1.0,False
+Ettin,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,440,447,-0.1154,0.84035,1.0,False
+Ettin,prefisso senza marcatori,no_highlight,plain,senza segnalati,-,440,447,-0.1154,0.84035,1.0,False
+Ettin,lemma,word_only,plain,tutti i fold,-,408,431,-0.37916,0.44756,1.0,False
+Ettin,lemma,word_only,plain,senza segnalati,-,408,431,-0.37916,0.44756,1.0,False
+Ettin,tag costante,pos_only,plain,tutti i fold,-,415,447,-0.52753,0.29102,1.0,False
+Ettin,tag costante,pos_only,plain,senza segnalati,-,415,447,-0.52753,0.29102,1.0,False
+Ettin,lemma contro tag,word_only,pos_only,tutti i fold,-,455,446,0.14837,0.78986,1.0,False
+Ettin,lemma contro tag,word_only,pos_only,senza segnalati,-,455,446,0.14837,0.78986,1.0,False
+EuroBERT,marcatori con prefisso,full,no_highlight,tutti i fold,-,641,640,0.01649,1.0,1.0,False
+EuroBERT,marcatori con prefisso,full,no_highlight,senza segnalati,"1,4",299,291,0.21978,0.77323,1.0,False
+EuroBERT,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,683,548,2.22552,0.00013,0.00092,True
+EuroBERT,marcatori senza prefisso,no_prefix,plain,senza segnalati,4,438,430,0.16485,0.81221,1.0,False
+EuroBERT,prefisso con marcatori,full,no_prefix,tutti i fold,-,491,574,-1.36828,0.01195,0.04778,True
+EuroBERT,prefisso con marcatori,full,no_prefix,senza segnalati,1,372,352,0.41212,0.48013,1.0,False
+EuroBERT,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,542,491,0.84075,0.11974,0.35923,False
+EuroBERT,prefisso senza marcatori,no_highlight,plain,senza segnalati,4,408,356,1.0715,0.06495,0.39211,False
+EuroBERT,lemma,word_only,plain,tutti i fold,-,620,614,0.09891,0.88682,1.0,False
+EuroBERT,lemma,word_only,plain,senza segnalati,"3,4",268,242,0.71429,0.26827,1.0,False
+EuroBERT,tag costante,pos_only,plain,tutti i fold,-,569,460,1.7969,0.00075,0.00452,True
+EuroBERT,tag costante,pos_only,plain,senza segnalati,4,368,354,0.28848,0.62855,1.0,False
+EuroBERT,lemma contro tag,word_only,pos_only,tutti i fold,-,530,633,-1.69799,0.00277,0.01383,True
+EuroBERT,lemma contro tag,word_only,pos_only,senza segnalati,3,427,372,1.13332,0.05602,0.39211,False
+NeoBERT,marcatori con prefisso,full,no_highlight,tutti i fold,-,418,480,-1.02209,0.04173,0.16692,False
+NeoBERT,marcatori con prefisso,full,no_highlight,senza segnalati,-,418,480,-1.02209,0.04173,0.16692,False
+NeoBERT,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,527,582,-0.90669,0.10486,0.20972,False
+NeoBERT,marcatori senza prefisso,no_prefix,plain,senza segnalati,-,527,582,-0.90669,0.10486,0.20972,False
+NeoBERT,prefisso con marcatori,full,no_prefix,tutti i fold,-,570,456,1.87933,0.00041,0.00248,True
+NeoBERT,prefisso con marcatori,full,no_prefix,senza segnalati,-,570,456,1.87933,0.00041,0.00248,True
+NeoBERT,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,585,464,1.99472,0.00021,0.00146,True
+NeoBERT,prefisso senza marcatori,no_highlight,plain,senza segnalati,-,585,464,1.99472,0.00021,0.00146,True
+NeoBERT,lemma,word_only,plain,tutti i fold,-,501,431,1.15397,0.02376,0.1188,False
+NeoBERT,lemma,word_only,plain,senza segnalati,-,501,431,1.15397,0.02376,0.1188,False
+NeoBERT,tag costante,pos_only,plain,tutti i fold,-,492,432,0.98912,0.0522,0.16692,False
+NeoBERT,tag costante,pos_only,plain,senza segnalati,-,492,432,0.98912,0.0522,0.16692,False
+NeoBERT,lemma contro tag,word_only,pos_only,tutti i fold,-,438,428,0.16485,0.75975,0.75975,False
+NeoBERT,lemma contro tag,word_only,pos_only,senza segnalati,-,438,428,0.16485,0.75975,0.75975,False
+mmBERT,marcatori con prefisso,full,no_highlight,tutti i fold,-,354,385,-0.51105,0.26977,1.0,False
+mmBERT,marcatori con prefisso,full,no_highlight,senza segnalati,-,354,385,-0.51105,0.26977,1.0,False
+mmBERT,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,440,407,0.54402,0.27153,1.0,False
+mmBERT,marcatori senza prefisso,no_prefix,plain,senza segnalati,-,440,407,0.54402,0.27153,1.0,False
+mmBERT,prefisso con marcatori,full,no_prefix,tutti i fold,-,355,394,-0.64293,0.16494,0.82472,False
+mmBERT,prefisso con marcatori,full,no_prefix,senza segnalati,-,355,394,-0.64293,0.16494,0.82472,False
+mmBERT,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,421,396,0.41213,0.40112,1.0,False
+mmBERT,prefisso senza marcatori,no_highlight,plain,senza segnalati,-,421,396,0.41213,0.40112,1.0,False
+mmBERT,lemma,word_only,plain,tutti i fold,-,376,325,0.84075,0.05889,0.35331,False
+mmBERT,lemma,word_only,plain,senza segnalati,-,376,325,0.84075,0.05889,0.35331,False
+mmBERT,tag costante,pos_only,plain,tutti i fold,-,380,322,0.95615,0.03138,0.21964,False
+mmBERT,tag costante,pos_only,plain,senza segnalati,-,380,322,0.95615,0.03138,0.21964,False
+mmBERT,lemma contro tag,word_only,pos_only,tutti i fold,-,342,349,-0.1154,0.81947,1.0,False
+mmBERT,lemma contro tag,word_only,pos_only,senza segnalati,-,342,349,-0.1154,0.81947,1.0,False
+ModernBERT,marcatori con prefisso,full,no_highlight,tutti i fold,-,489,559,-1.15397,0.03301,0.19803,False
+ModernBERT,marcatori con prefisso,full,no_highlight,senza segnalati,-,489,559,-1.15397,0.03301,0.19803,False
+ModernBERT,marcatori senza prefisso,no_prefix,plain,tutti i fold,-,454,577,-2.0277,0.00014,0.001,True
+ModernBERT,marcatori senza prefisso,no_prefix,plain,senza segnalati,-,454,577,-2.0277,0.00014,0.001,True
+ModernBERT,prefisso con marcatori,full,no_prefix,tutti i fold,-,535,480,0.90669,0.09003,0.36013,False
+ModernBERT,prefisso con marcatori,full,no_prefix,senza segnalati,-,535,480,0.90669,0.09003,0.36013,False
+ModernBERT,prefisso senza marcatori,no_highlight,plain,tutti i fold,-,454,452,0.03297,0.9735,0.9735,False
+ModernBERT,prefisso senza marcatori,no_highlight,plain,senza segnalati,-,454,452,0.03297,0.9735,0.9735,False
+ModernBERT,lemma,word_only,plain,tutti i fold,-,392,418,-0.42862,0.37973,0.75946,False
+ModernBERT,lemma,word_only,plain,senza segnalati,-,392,418,-0.42862,0.37973,0.75946,False
+ModernBERT,tag costante,pos_only,plain,tutti i fold,-,351,320,0.51105,0.24679,0.74036,False
+ModernBERT,tag costante,pos_only,plain,senza segnalati,-,351,320,0.51105,0.24679,0.74036,False
+ModernBERT,lemma contro tag,word_only,pos_only,tutti i fold,-,360,417,-0.93966,0.04447,0.22234,False
+ModernBERT,lemma contro tag,word_only,pos_only,senza segnalati,-,360,417,-0.93966,0.04447,0.22234,False

@@ -1,0 +1,300 @@
+% Manuscript for Intelligenza Artificiale (Sage), journal code INA.
+% Class and bibliography style: official Sage LaTeX template (sagej.cls, sagev.bst).
+% Sage Vancouver references (numbered), as required by the INA submission guidelines.
+% The text of each section is still in the Italian Word draft
+% (bozza/Bozza_paper_errori_condivisi_WiC.docx); the comments say which part goes where.
+\documentclass[Royal,sagev,times]{sagej}
+
+\usepackage{moreverb,url}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[colorlinks,bookmarksopen,bookmarksnumbered,citecolor=red,urlcolor=red]{hyperref}
+
+\newcommand{\fmt}[1]{\texttt{#1}}
+
+\begin{document}
+
+\runninghead{Daloiso et al.}
+
+\title{Same pairs, same errors? Encoders, input format and shared errors in Word-in-Context}
+
+\author{Claudio Daloiso\affilnum{1}, Francesca Fallucchi\affilnum{1}, Manuel Gozzi\affilnum{1} and Alessandro Ligi\affilnum{1}}
+
+\affiliation{\affilnum{1}Department of Engineering Sciences, Guglielmo Marconi University, Rome, Italy}
+
+\corrauth{Claudio Daloiso, Department of Engineering Sciences, Guglielmo Marconi University, Via Plinio 44, 00193 Rome, Italy.}
+% TODO: check the postal address and add ORCID iDs in the submission system.
+
+\email{c.daloiso@studenti.unimarconi.it}
+
+\begin{abstract}
+% Unstructured, at most 200 words (INA guidelines).
+Studies of input formats for Word-in-Context (WiC) usually compare formats by out-of-fold accuracy. We ask a different question: which pairs are misclassified. Starting from the published out-of-fold predictions of seven encoders in six input formats on the 6,066 labelled SuperGLUE WiC pairs, we measure how much the error sets overlap with the Jaccard index, Cohen's $\kappa$ and Fleiss' $\kappa$. The same encoder in two formats misclassifies largely the same pairs (mean Cohen's $\kappa$ 0.54; Fleiss' $\kappa$ 0.54), whereas two encoders in the same format overlap little more than configurations that differ in both factors (Cohen's $\kappa$ 0.37 vs 0.36; Fleiss' $\kappa$ 0.36). In a decomposition of error variability, the pair accounts for 39\%, the pair $\times$ encoder interaction for 21\% and the pair $\times$ format interaction for 6\%. Near-zero accuracy differences hide hundreds of changed answers, and several significant format contrasts depend on a few folds in which training failed. Finally, errors grow with the distance between a pair's label and the training label rate of its lemma, and writing the lemma in a prefix strengthens this dependence. All numbers are reproduced by a notebook that reads the data from GitHub at fixed commits.
+\end{abstract}
+
+\keywords{Word-in-Context, input representation, error analysis, error consistency, inter-rater agreement, bidirectional encoders}
+
+\maketitle
+
+\section{Introduction}
+% Word draft, section 1 (research questions D1--D4 become RQ1--RQ4).
+WiC asks whether a word has the same meaning in two sentences \cite{pilehvar2019wic}. % TODO
+
+\section{Related work}
+% Word draft, section 2: WiC and its biases \cite{wang2019superglue,liu2021context};
+% markers and prefixes \cite{zhou2022improved,daloiso2026optimizing};
+% error consistency \cite{geirhos2020errorconsistency,kuncheva2003diversity,cohen1960kappa,fleiss1971kappa};
+% fine-tuning instability \cite{mosbach2021stability,mccoy2020berts}.
+
+\section{Data and method}
+
+\subsection{Predictions and protocol}
+% Word draft, section 3.1. Format table below.
+\begin{table}[t]
+\small\sf\centering
+\caption{Input formats.\label{tab:formats}}
+\begin{tabular}{lll}
+\toprule
+Format & Markers on the target word & Prefix\\
+\midrule
+\fmt{full} & yes & lemma + tag\\
+\fmt{no\_highlight} & no & lemma + tag\\
+\fmt{no\_prefix} & yes & none\\
+\fmt{plain} & no & none\\
+\fmt{word\_only} & no & lemma only\\
+\fmt{pos\_only} & no & tag only\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Overlap measures}
+% Word draft, section 3.2: Jaccard, Cohen's kappa, Fleiss' kappa, discordant counts.
+For two configurations $a$ and $b$ with error sets $E_a$ and $E_b$,
+\begin{equation}
+J(a,b) = \frac{|E_a \cap E_b|}{|E_a \cup E_b|}.
+\end{equation}
+For a group of $r$ configurations, let $n_i$ be the number of configurations that misclassify pair $i$ and $\bar p$ the error rate of the whole group. Fleiss' $\kappa$ \cite{fleiss1971kappa} is
+\begin{equation}
+P_i = \frac{n_i(n_i-1) + (r-n_i)(r-n_i-1)}{r(r-1)},\qquad
+P_e = \bar p^{\,2} + (1-\bar p)^2,\qquad
+\kappa_F = \frac{\bar P - P_e}{1 - P_e}.
+\end{equation}
+
+\subsection{Analyses}
+% Word draft, section 3.3.
+
+\section{Results}
+
+\subsection{Accuracy}
+% Word draft, section 4.1.
+\begin{table}[t]
+\small\sf\centering
+\caption{Out-of-fold accuracy (\%) on 6,066 pairs, five folds.\label{tab:accuracy}}
+\begin{tabular}{lrrrrrr}
+\toprule
+Encoder & \fmt{full} & \fmt{no\_highl.} & \fmt{no\_prefix} & \fmt{plain} & \fmt{word\_only} & \fmt{pos\_only}\\
+\midrule
+NomicBERT & 67.16 & 61.44 & 62.22 & 59.05 & 61.64 & 53.36 \\
+UltraBERT & 73.46 & 78.17 & 72.62 & 76.31 & 77.73 & 78.34 \\
+Ettin & 68.71 & 70.85 & 68.41 & 70.97 & 70.59 & 70.44 \\
+EuroBERT & 72.62 & 72.60 & 73.99 & 71.76 & 71.86 & 73.56 \\
+NeoBERT & 76.10 & 77.12 & 74.22 & 75.12 & 76.28 & 76.11 \\
+mmBERT & 74.17 & 74.68 & 74.81 & 74.27 & 75.11 & 75.22 \\
+ModernBERT & 69.37 & 70.52 & 68.46 & 70.49 & 70.06 & 71.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Errors follow the encoder, not the format (RQ1)}
+% Word draft, section 4.2: Table 2 (summary), Table 3 (Fleiss), Figure 1 (encoder matrix), Figure 2 (format matrix and Fleiss).
+\begin{table}[t]
+\small\sf\centering
+\caption{Error overlap by type of comparison (means).\label{tab:overlap}}
+\begin{tabular}{lrrrrr}
+\toprule
+Comparison & $N$ & Jaccard & Jaccard (indep.) & $\kappa$ & Changed (\%)\\
+\midrule
+Same encoder (horizontal) & 105 & 0.517 & 0.167 & 0.543 & 18.8 \\
+Same format (vertical) & 126 & 0.384 & 0.163 & 0.371 & 26.1 \\
+Both different (mixed) & 630 & 0.376 & 0.164 & 0.361 & 26.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\small\sf\centering
+\caption{Fleiss' $\kappa$ and mean Cohen's $\kappa$ on error indicators, by group of configurations; last column: Fleiss' $\kappa$ on the predicted labels.\label{tab:fleiss}}
+\begin{tabular}{lrrr}
+\toprule
+Group & Fleiss $\kappa$ & mean Cohen $\kappa$ & Fleiss $\kappa$ (answers)\\
+\midrule
+NomicBERT, 6 formats & 0.287 & 0.290 & 0.313 \\
+UltraBERT, 6 formats & 0.540 & 0.543 & 0.665 \\
+Ettin, 6 formats & 0.611 & 0.611 & 0.656 \\
+EuroBERT, 6 formats & 0.512 & 0.513 & 0.612 \\
+NeoBERT, 6 formats & 0.557 & 0.557 & 0.675 \\
+mmBERT, 6 formats & 0.663 & 0.663 & 0.741 \\
+ModernBERT, 6 formats & 0.622 & 0.622 & 0.667 \\
+\midrule
+\texttt{full}, 7 encoders & 0.399 & 0.400 & 0.507 \\
+\texttt{no\_highlight}, 7 encoders & 0.365 & 0.374 & 0.489 \\
+\texttt{no\_prefix}, 7 encoders & 0.359 & 0.363 & 0.462 \\
+\texttt{plain}, 7 encoders & 0.354 & 0.366 & 0.465 \\
+\texttt{word\_only}, 7 encoders & 0.382 & 0.390 & 0.493 \\
+\texttt{pos\_only}, 7 encoders & 0.303 & 0.331 & 0.428 \\
+\midrule
+Mean, same encoder & 0.542 & 0.543 & 0.618 \\
+Mean, same format & 0.360 & 0.371 & 0.474 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure/fig1_errori_condivisi.png}
+\caption{(a) Jaccard index of the error sets by type of comparison; each point is a pair of configurations. (b) Mean Cohen's $\kappa$ between encoders, computed on same-format comparisons.\label{fig:overlap}}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure/fig2_formati_fleiss.png}
+\caption{(a) Mean Cohen's $\kappa$ between formats, computed on same-encoder comparisons and averaged over the seven encoders; same colour scale as Figure~\ref{fig:overlap}b. (b) Fleiss' $\kappa$ (filled) and mean Cohen's $\kappa$ (open) on error indicators, for the six formats of each encoder and the seven encoders of each format.\label{fig:formats}}
+\end{figure*}
+
+\subsection{How much is a property of the pair (RQ2)}
+% Word draft, section 4.3.
+\begin{table}[t]
+\small\sf\centering
+\caption{Sum-of-squares decomposition of the error cube (pair $\times$ encoder $\times$ format).\label{tab:decomposition}}
+\begin{tabular}{lr}
+\toprule
+Component & Share (\%)\\
+\midrule
+Pair & 39.04\\
+Pair $\times$ encoder & 21.45\\
+Pair $\times$ format & 6.12\\
+Encoder & 1.19\\
+Encoder $\times$ format & 0.17\\
+Format & 0.01\\
+Residual & 32.01\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Failed folds and format contrasts (RQ3)}
+% Word draft, section 4.4.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figure/fig3_run.png}
+\caption{Accuracy of the 210 runs (encoder $\times$ format $\times$ fold). Open markers are flagged runs.\label{fig:runs}}
+\end{figure}
+
+\begin{table}[t]
+\small\sf\centering
+\caption{Significant contrasts after Holm correction (out of 7 per encoder).\label{tab:mcnemar}}
+\begin{tabular}{lrr}
+\toprule
+Encoder & All folds & Without flagged folds\\
+\midrule
+NomicBERT & 7 & 5\\
+UltraBERT & 5 & 3\\
+EuroBERT & 4 & 0\\
+Ettin & 2 & 2\\
+NeoBERT & 2 & 2\\
+ModernBERT & 1 & 1\\
+mmBERT & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Accuracy hides changed answers}
+% Word draft, section 4.5.
+\begin{table}[t]
+\small\sf\centering
+\caption{From \fmt{full} to \fmt{no\_highlight}: changed answers and net balance (recoveries $-$ new errors).\label{tab:changes}}
+\begin{tabular}{lrrrrr}
+\toprule
+Encoder & \fmt{full} (\%) & \fmt{no\_highl.} (\%) & Changed & Changed (\%) & Balance\\
+\midrule
+NomicBERT & 67.16 & 61.44 & 1573 & 25.9 & $-347$\\
+UltraBERT & 73.46 & 78.17 & 1212 & 20.0 & $+286$\\
+\quad without fold 0 & 76.50 & 77.93 & 757/4852 & 15.6 & $+69$\\
+Ettin & 68.71 & 70.85 & 924 & 15.2 & $+130$\\
+EuroBERT & 72.62 & 72.60 & 1281 & 21.1 & $-1$\\
+\quad without folds 1, 4 & 74.97 & 74.75 & 590/3640 & 16.2 & $-8$\\
+NeoBERT & 76.10 & 77.12 & 898 & 14.8 & $+62$\\
+mmBERT & 74.17 & 74.68 & 739 & 12.2 & $+31$\\
+ModernBERT & 69.37 & 70.52 & 1048 & 17.3 & $+70$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{What makes a pair hard: the lemma prior (RQ4)}
+% Word draft, sections 4.6 and 4.7.
+\begin{table}[t]
+\small\sf\centering
+\caption{Binomial regression on the number of errors over 42 configurations, cluster-robust standard errors by lemma; pairs whose lemma was seen in training. Continuous variables are standardised.\label{tab:binomial}}
+\begin{tabular}{lrrr}
+\toprule
+Variable & OR & 95\% CI & $p$\\
+\midrule
+Distance from prior & 1.68 & 1.59--1.77 & $<0.001$\\
+Label ``same meaning'' & 0.74 & 0.66--0.83 & $<0.001$\\
+Same surface form & 1.22 & 1.10--1.36 & $<0.001$\\
+Lexical overlap & 0.89 & 0.85--0.94 & $<0.001$\\
+Lemma occurrences (log) & 0.92 & 0.88--0.97 & 0.002\\
+Verb & 0.95 & 0.86--1.06 & 0.40\\
+Minimum length & 0.99 & 0.95--1.04 & 0.73\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure/fig4_prior_lemma.png}
+\caption{(a) Mean error over the 42 configurations by distance from the lemma prior. (b) Accuracy gap between prior-consistent and prior-contrary pairs, with and without the lemma in the prefix, for the six encoders other than NomicBERT.\label{fig:prior}}
+\end{figure*}
+
+\section{Discussion}
+% Word draft, section 5.
+
+\section{Limitations}
+% TODO: one training run per configuration and fold; hyperparameters tuned on DeBERTa/RoBERTa;
+% paper models' predictions available only for accuracy; associative analysis of the lemma prior.
+
+\section{Conclusion}
+% TODO
+
+\begin{acks}
+% TODO
+\end{acks}
+
+\section*{Author contributions}
+% TODO: CRediT roles for the four authors.
+
+\section*{Statements and declarations}
+
+\subsection*{Ethical considerations}
+Not applicable.
+
+\subsection*{Consent to participate}
+Not applicable.
+
+\subsection*{Consent for publication}
+Not applicable.
+
+\subsection*{Declaration of conflicting interest}
+The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
+
+\subsection*{Funding}
+The authors received no financial support for the research, authorship, and/or publication of this article. % TODO: confirm
+
+\subsection*{Data availability}
+The out-of-fold predictions, the code and the notebook that reproduces every table and figure are available at \url{https://github.com/Claus94x/wic-input-representations}. % TODO: fix the commit or a Zenodo DOI
+
+\nocite{*} % provvisorio: mostra tutta la bibliografia finché il testo non è scritto
+\bibliographystyle{sagev}
+\bibliography{refs}
+
+\end{document}

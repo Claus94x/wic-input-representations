@@ -1,0 +1,57 @@
+modello,contrasto,sottoinsieme,n,delta_pp,p
+NomicBERT,word_only − plain,tutte,6066,2.5882,0.0011
+NomicBERT,word_only − plain,conformi,2918,6.7512,0.0
+NomicBERT,word_only − plain,contrarie,1682,-5.7669,0.0003
+NomicBERT,word_only − plain,lemma nuovo,1036,4.6332,0.0134
+NomicBERT,no_highlight − plain,tutte,6066,2.3904,0.0018
+NomicBERT,no_highlight − plain,conformi,2918,9.7327,0.0
+NomicBERT,no_highlight − plain,contrarie,1682,-9.0369,0.0
+NomicBERT,no_highlight − plain,lemma nuovo,1036,1.6409,0.4124
+UltraBERT,word_only − plain,tutte,6066,1.4177,0.003
+UltraBERT,word_only − plain,conformi,2918,2.4332,0.0001
+UltraBERT,word_only − plain,contrarie,1682,0.0,1.0
+UltraBERT,word_only − plain,lemma nuovo,1036,0.9653,0.4437
+UltraBERT,no_highlight − plain,tutte,6066,1.8628,0.0001
+UltraBERT,no_highlight − plain,conformi,2918,2.0562,0.0008
+UltraBERT,no_highlight − plain,contrarie,1682,1.7836,0.0928
+UltraBERT,no_highlight − plain,lemma nuovo,1036,1.3514,0.2718
+Ettin,word_only − plain,tutte,6066,-0.3792,0.4476
+Ettin,word_only − plain,conformi,2918,2.1933,0.001
+Ettin,word_only − plain,contrarie,1682,-4.7562,0.0
+Ettin,word_only − plain,lemma nuovo,1036,-0.4826,0.7269
+Ettin,no_highlight − plain,tutte,6066,-0.1154,0.8404
+Ettin,no_highlight − plain,conformi,2918,3.1871,0.0
+Ettin,no_highlight − plain,contrarie,1682,-5.0535,0.0
+Ettin,no_highlight − plain,lemma nuovo,1036,-0.2896,0.8624
+EuroBERT,word_only − plain,tutte,6066,0.0989,0.8868
+EuroBERT,word_only − plain,conformi,2918,2.2618,0.0017
+EuroBERT,word_only − plain,contrarie,1682,-5.648,0.0
+EuroBERT,word_only − plain,lemma nuovo,1036,2.027,0.1938
+EuroBERT,no_highlight − plain,tutte,6066,0.8408,0.1197
+EuroBERT,no_highlight − plain,conformi,2918,2.2276,0.0012
+EuroBERT,no_highlight − plain,contrarie,1682,-2.6159,0.0229
+EuroBERT,no_highlight − plain,lemma nuovo,1036,1.2548,0.3853
+NeoBERT,word_only − plain,tutte,6066,1.154,0.0238
+NeoBERT,word_only − plain,conformi,2918,1.9191,0.0039
+NeoBERT,word_only − plain,contrarie,1682,-1.4269,0.2081
+NeoBERT,word_only − plain,lemma nuovo,1036,1.7375,0.1705
+NeoBERT,no_highlight − plain,tutte,6066,1.9947,0.0002
+NeoBERT,no_highlight − plain,conformi,2918,2.913,0.0
+NeoBERT,no_highlight − plain,contrarie,1682,0.3567,0.7966
+NeoBERT,no_highlight − plain,lemma nuovo,1036,0.6757,0.6609
+mmBERT,word_only − plain,tutte,6066,0.8408,0.0589
+mmBERT,word_only − plain,conformi,2918,2.7416,0.0
+mmBERT,word_only − plain,contrarie,1682,-1.1296,0.2342
+mmBERT,word_only − plain,lemma nuovo,1036,0.0965,1.0
+mmBERT,no_highlight − plain,tutte,6066,0.4121,0.4011
+mmBERT,no_highlight − plain,conformi,2918,1.7135,0.008
+mmBERT,no_highlight − plain,contrarie,1682,-1.1296,0.2794
+mmBERT,no_highlight − plain,lemma nuovo,1036,0.4826,0.7207
+ModernBERT,word_only − plain,tutte,6066,-0.4286,0.3797
+ModernBERT,word_only − plain,conformi,2918,1.3708,0.0327
+ModernBERT,word_only − plain,contrarie,1682,-4.3401,0.0
+ModernBERT,word_only − plain,lemma nuovo,1036,1.2548,0.2944
+ModernBERT,no_highlight − plain,tutte,6066,0.033,0.9735
+ModernBERT,no_highlight − plain,conformi,2918,3.4955,0.0
+ModernBERT,no_highlight − plain,contrarie,1682,-5.2319,0.0
+ModernBERT,no_highlight − plain,lemma nuovo,1036,-0.2896,0.8614

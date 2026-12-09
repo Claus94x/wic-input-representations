@@ -1,0 +1,14 @@
+{
+  "progetto": {
+    "repository": "Claus94x/wic-input-representations",
+    "commit": "69926e1fa06f9401da8d6d24783045bdf51d1f71"
+  },
+  "superglue": {
+    "repository": "hwxu20/GPS",
+    "commit": "f5b24843efa8e209cee5fc1257ecc55a39134d11"
+  },
+  "wic_originale": {
+    "repository": "kduxin/firelang",
+    "commit": "3140591090942cb12a611b96427693a995aae6a8"
+  }
+}

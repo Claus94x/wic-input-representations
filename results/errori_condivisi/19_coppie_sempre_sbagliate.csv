@@ -1,0 +1,26 @@
+pool_idx,lemma,pos,gold,prior,sentence1,sentence2
+38,subvert,V,0,,Do school counselors subvert young children?,We must not let our civil liberties be subverted by the current crisis.
+131,pursuit,N,0,1.0,The pursuit of love.,"Unremitting pursuit of wealth doesn't bring happiness, particularly if successful."
+236,catch,V,1,0.21212121212121213,Catch one's breath.,I caught some Z's on the train.
+453,agonist,N,0,,When bending the elbow the biceps are the agonist.,Acetylcholine is an agonist at the a cholinergic receptor.
+765,post,N,1,0.375,He occupied a post in the treasury.,Sent via post.
+1208,torrent,N,0,1.0,They endured a torrent of inquiries.,A torrent of abuse.
+2156,point,N,1,0.10714285714285714,To fall off a point.,He checked the point on his compass.
+2436,loss,N,1,0.0,The match ended in their first loss of the season.,His loss of credibility led to his resignation.
+2909,strength,N,1,0.0,They measured the station's signal strength.,He had the strength of ten men.
+3007,disposition,N,0,1.0,He has a happy disposition.,I have little disposition now to do as you say.
+3172,draw,V,1,0.20689655172413793,Draw a wagon.,A ship's sail is said to draw when it is filled with wind.
+3196,body,N,1,0.36363636363636365,"Penny was in the scullery, pressing the body of her new dress.",They moved their arms and legs and bodies.
+3666,implement,V,0,0.0,Implement a procedure.,"It's a good thought, but it will be a difficult thing to implement."
+3748,outfitter,N,0,,An outfitter provided everything needed for the safari.,"Before his first walking holiday, he went to a specialist outfitter to buy some boots."
+4036,cut,V,1,0.29411764705882354,Cut a movie scene.,Cut the engines when the plane comes to a halt!
+4227,turn,V,1,0.22580645161290322,Turn on the spot.,The wheels are turning.
+4324,stretch,N,1,0.5,Running at full stretch.,By no stretch of the imagination.
+5056,stretch,N,1,0.25,He did a stretch in the federal penitentiary.,There were stretches of boredom.
+5154,degree,N,0,0.3333333333333333,She has two bachelor's degrees and is studying towards a master's degree.,90 degrees Fahrenheit is equivalent to 32.2 degrees Celsius.
+5343,regret,V,0,,I regret I can't come to the party.,"I regret that I have to do this, but I don't have a choice."
+5529,worship,V,0,,They worship in the traditional manner.,Many Hindus worship Shiva.
+5871,protest,N,1,,The senator rose to register his protest.,They finished the game under protest to the league president.
+5875,exile,N,0,,He lived in exile.,She lived as an exile.
+5943,heritage,N,0,,The world's heritage of knowledge.,A heritage of freedom.
+5989,fuss,V,0,,Don't fuss too much over the grandchildren -- they are quite big now.,She fusses over her husband.

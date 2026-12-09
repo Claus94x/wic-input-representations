@@ -1,0 +1,14 @@
+direzione,gruppo,migliore_singolo,voto,oracolo,voto_meno_migliore
+orizzontale,NomicBERT,67.161,66.139,93.027,-1.022
+orizzontale,UltraBERT,78.173,78.454,91.527,0.28
+orizzontale,Ettin,70.969,71.002,86.317,0.033
+orizzontale,EuroBERT,73.986,75.157,91.048,1.17
+orizzontale,NeoBERT,77.118,77.135,91.527,0.016
+orizzontale,mmBERT,75.107,75.47,87.768,0.363
+orizzontale,ModernBERT,70.524,70.936,86.35,0.412
+verticale,full,76.096,75.701,94.774,-0.396
+verticale,no_highlight,78.173,76.706,95.813,-1.467
+verticale,no_prefix,74.81,75.338,95.302,0.528
+verticale,plain,76.311,75.651,95.747,-0.659
+verticale,word_only,77.728,76.311,95.401,-1.418
+verticale,pos_only,78.338,76.772,97.033,-1.566
